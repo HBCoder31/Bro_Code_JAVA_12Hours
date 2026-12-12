@@ -1,7 +1,6 @@
-package BroCodeJava.ObjectOriented.Oops.ArratLists;
+package BroCodeJava.ObjectOriented.Oops.ArrayLists;
 
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Collections;
 
 public class Main {
