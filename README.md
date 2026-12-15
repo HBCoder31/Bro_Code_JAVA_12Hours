@@ -7,7 +7,7 @@
 [![Java](https://img.shields.io/badge/Java-25%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://jdk.java.net/)
 [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/)
 [![Course](https://img.shields.io/badge/Course-12_Hours-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/xTtL8E4LzTQ)
-[![Progress](https://img.shields.io/badge/Progress-55%2F71_lessons-2ea44f?style=for-the-badge)](#progress-tracker)
+[![Progress](https://img.shields.io/badge/Progress-65%2F71_lessons-2ea44f?style=for-the-badge)](#progress-tracker)
 [![Status](https://img.shields.io/badge/Status-In_Progress-blue?style=for-the-badge)](#progress-tracker)
 
 [▶ Watch the course](https://youtu.be/xTtL8E4LzTQ) · [🚀 Run it locally](#how-to-run) · [🗺️ Lesson map](#lesson-map) · [👤 Author](#author)
@@ -22,14 +22,14 @@ This repo is my practice log for the **12-hour Java course by [Bro Code](https:/
 
 > 💡 **Why hand-type?** Reading code teaches you what it does. Typing it teaches you *why it breaks.*
 
-The repo follows the video's structure, from "Hello World" all the way through OOP, with a **mini-project after almost every concept** (marked ⭐ in the video).
+The repo follows the video's structure, from "Hello World" all the way through OOP, File I/O, Dates/Timers, and console mini-projects (marked ⭐ in the video).
 
 <table>
 <tr>
 <td align="center"><b>71</b><br/>lessons in the course</td>
-<td align="center"><b>55</b><br/>covered so far</td>
-<td align="center"><b>95</b><br/>Java files</td>
-<td align="center"><b>~3,000</b><br/>lines hand-typed</td>
+<td align="center"><b>65</b><br/>covered so far</td>
+<td align="center"><b>109</b><br/>Java files</td>
+<td align="center"><b>~3,600+</b><br/>lines hand-typed</td>
 </tr>
 </table>
 
@@ -39,8 +39,8 @@ The repo follows the video's structure, from "Hello World" all the way through O
 
 ## 📈 Progress Tracker
 
-✅ **Done:** Basics → Control flow → Methods → Arrays → 9 mini-games → Full OOP series
-🚧 **Up next:** ArrayLists, Exception Handling, File I/O, Music Player, Hangman, Threads, Alarm Clock…
+✅ **Done:** Basics → Control flow → Methods → Arrays → Full OOP series → ArrayLists → Exception Handling → File I/O → Dates & Times → Anonymous Classes → TimerTasks → 15 mini-projects & games
+🚧 **Up next:** Generics, HashMaps, Enums, Threading, Multithreading, Alarm Clock
 
 ---
 
@@ -52,14 +52,16 @@ Code is split by *how* I practiced it, not just by topic:
 Bro_Code_JAVA_12Hours/
 └── src/BroCodeJava/
     ├── Codes/             → 🧪 Core language concepts (one file per lesson)
-    ├── Projects/          → ⭐ Mini-projects & games that combine those concepts
-    └── ObjectOriented/
-        └── Oops/          → 🧱 OOP series — one package per concept, each with its own Main
+    ├── Projects/          → ⭐ Mini-projects & games (single-file & multi-file packages)
+    ├── ObjectOriented/
+    │   └── Oops/          → 🧱 OOP series, ArrayLists, Exceptions & File I/O (one package per concept)
+    └── TimeRelated/       → ⏱️ Dates & Times, Anonymous Classes & TimerTasks
 ```
 
 - **`Codes/`** — small, focused experiments. Open one, read the comments, run it.
-- **`Projects/`** — the "now put it all together" lessons (calculator, banking, slot machine…).
-- **`ObjectOriented/Oops/`** — each OOP idea (inheritance, interfaces, composition…) lives in its **own package** so the helper classes (`Animal`, `Car`, `Dog`…) don't clash between lessons.
+- **`Projects/`** — the "now put it all together" lessons (calculator, banking, slot machine, audio player, hangman, countdown timer…).
+- **`ObjectOriented/Oops/`** — each OOP idea, collection, or I/O topic lives in its **own package** so helper classes (`Animal`, `Car`, `Dog`, `Main`…) don't clash between lessons.
+- **`TimeRelated/`** — date/time APIs, anonymous inner classes, and scheduled `TimerTask` demos.
 
 ---
 
@@ -73,7 +75,7 @@ Click a lesson to jump to that exact moment in the video. ✅ = typed & pushed, 
 
 | # | Time | Topic | Code |
 |---|------|-------|------|
-| 1 | [00:00:00](https://www.youtube.com/watch?v=xTtL8E4LzTQ) | Introduction to Java ☕ | ✅ |
+| 1 | [00:00:00](https://www.youtube.com/watch?v=xTtL8E4LzTQ) | Introduction to Java ☕ | ✅ [`Main.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/Main.java) |
 | 2 | [00:10:58](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=658s) | Variables ❎ | ✅ [`variable.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/variable.java) |
 | 3 | [00:31:30](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=1890s) | User input ⌨️ | ✅ [`UserInput.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/UserInput.java) |
 | 5 | [00:54:08](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=3248s) | Arithmetic 🧮 | ✅ [`ArithmeticOperators.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/ArithmeticOperators.java) |
@@ -123,8 +125,11 @@ Each one is runnable and interactive in the console.
 | 36 | [05:44:13](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=20653s) | ⭐ Quiz game 💯 | ✅ [`JavaQuizGame.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/JavaQuizGame.java) |
 | 37 | [05:59:14](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=21554s) | ⭐ Rock paper scissors 🗿 | ✅ [`RockPaperScissors.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/RockPaperScissors.java) |
 | 38 | [06:15:02](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=22502s) | ⭐ Slot machine 🎰 | ✅ [`SlotMachine.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/SlotMachine.java) |
+| 60 | [09:28:50](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=34130s) | ⭐ Music player 🎼 | ✅ [`AudioPlayer/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/AudioPlayer) |
+| 61 | [09:43:10](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=34990s) | ⭐ Hangman game 🕺 | ✅ [`HangmanGame/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/HangmanGame) |
+| 65 | [10:31:45](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37905s) | ⭐ Countdown timer ⏳ | ✅ [`CountDownTimer/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/CountDownTimer) |
 
-### 🧱 Object-Oriented Programming
+### 🧱 Object-Oriented Programming, Collections & File I/O
 
 Each concept is its own package under [`src/BroCodeJava/ObjectOriented/Oops/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops).
 
@@ -147,21 +152,25 @@ Each concept is its own package under [`src/BroCodeJava/ObjectOriented/Oops/`](h
 | 53 | [08:29:39](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=30579s) | Aggregation 🏫 | ✅ [`Aggregation/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Aggregation) |
 | 54 | [08:39:02](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=31142s) | Composition ⚙️ | ✅ [`Composition/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Composition) |
 | 55 | [08:45:17](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=31517s) | Wrapper classes 🎁 | ✅ [`WrapperClasses/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/WrapperClasses) |
+| 56 | [08:55:51](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=32151s) | ArrayLists 📃 | ✅ [`ArrayLists/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/ArrayLists) |
+| 57 | [09:05:29](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=32729s) | Exception handling ⚠️ | ✅ [`Exceptions/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Exceptions) |
+| 58 | [09:13:28](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=33208s) | Write files ✍ | ✅ [`WriteFiles/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/WriteFiles) |
+| 59 | [09:21:58](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=33718s) | Read files 📖 | ✅ [`ReadFiles/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/ReadFiles) |
+
+### ⏱️ Time, Timers & Anonymous Classes
+
+Located under [`src/BroCodeJava/TimeRelated/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/TimeRelated).
+
+| # | Time | Topic | Code |
+|---|------|-------|------|
+| 62 | [10:11:42](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=36702s) | Dates & times 📆 | ✅ [`DatesAndTime.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/TimeRelated/DatesAndTime.java) |
+| 63 | [10:20:24](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37224s) | Anonymous classes 🕵️‍♂️ | ✅ [`AnonymousClasses/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/TimeRelated/AnonymousClasses) |
+| 64 | [10:25:23](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37523s) | TimerTasks ⏲️ | ✅ [`TimerTask/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/TimeRelated/TimerTask) |
 
 ### 🚧 Coming Soon
 
 | # | Time | Topic | Status |
 |---|------|-------|--------|
-| 56 | [08:55:51](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=32151s) | ArrayLists 📃 | ⏳ |
-| 57 | [09:05:29](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=32729s) | Exception handling ⚠️ | ⏳ |
-| 58 | [09:13:28](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=33208s) | Write files ✍ | ⏳ |
-| 59 | [09:21:58](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=33718s) | Read files 📖 | ⏳ |
-| 60 | [09:28:50](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=34130s) | ⭐ Music player 🎼 | ⏳ |
-| 61 | [09:43:10](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=34990s) | ⭐ Hangman game 🕺 | ⏳ |
-| 62 | [10:11:42](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=36702s) | Dates & times 📆 | ⏳ |
-| 63 | [10:20:24](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37224s) | Anonymous classes 🕵️‍♂️ | ⏳ |
-| 64 | [10:25:23](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37523s) | TimerTasks ⏲️ | ⏳ |
-| 65 | [10:31:45](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37905s) | ⭐ Countdown timer ⏳ | ⏳ |
 | 66 | [10:38:16](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=38296s) | Generics 📦 | ⏳ |
 | 67 | [10:52:09](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=39129s) | HashMaps 🗺️ | ⏳ |
 | 68 | [11:02:38](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=39758s) | Enums 📅 | ⏳ |
@@ -242,7 +251,7 @@ javac -d out $(find src -name "*.java")          # macOS / Linux / Git Bash
 
 # Run any program
 java -cp out BroCodeJava.Projects.SlotMachine
-java -cp out BroCodeJava.Codes.StringMethods
+java -cp out BroCodeJava.Projects.HangmanGame.Main
 java -cp out BroCodeJava.ObjectOriented.Oops.Inheritance.Inheritance
 ```
 
@@ -273,11 +282,12 @@ If you want a quick tour, run these and play:
 
 | Program | Why it's fun |
 |---------|--------------|
+| [`HangmanGame/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/HangmanGame) | File-backed word bank (`words.txt`), ASCII gallows & guess tracking |
+| [`AudioPlayer/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/AudioPlayer) | Console `.wav` music player with play, pause, reset & quit controls |
 | [`SlotMachine.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/SlotMachine.java) | Bets, symbols and payouts — combines loops, methods & randomness |
 | [`BankingProgram.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/BankingProgram.java) | Menu-driven deposit / withdraw / balance app |
+| [`CountDownTimer/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/CountDownTimer) | Live countdown built with `Timer` & `TimerTask` |
 | [`RockPaperScissors.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/RockPaperScissors.java) | Play against the computer |
-| [`NumberGuessingGame.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/NumberGuessingGame.java) | Higher / lower with attempt counting |
-| [`JavaQuizGame.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/JavaQuizGame.java) | Multiple-choice quiz with scoring |
 
 ---
 
@@ -286,8 +296,10 @@ If you want a quick tour, run these and play:
 - 🔹 Java syntax, types, operators and formatted output
 - 🔹 Control flow: `if`, `switch` (enhanced), ternary, loops, `break`/`continue`
 - 🔹 Methods, overloading, varargs and variable scope
-- 🔹 Arrays (1D & 2D), searching, and handling user input with `Scanner`
-- 🔹 The four pillars of OOP — **encapsulation, inheritance, polymorphism, abstraction** — plus aggregation vs composition
+- 🔹 Arrays (1D & 2D), dynamic `ArrayList`s, searching, and handling user input with `Scanner`
+- 🔹 The four pillars of OOP — **encapsulation, inheritance, polymorphism, abstraction** — plus aggregation vs composition & wrapper classes
+- 🔹 Exception handling (`try`/`catch`/`finally`) and File I/O (`FileWriter`, `BufferedReader`)
+- 🔹 Working with `java.time` (`LocalDate`, `LocalTime`, `LocalDateTime`, `DateTimeFormatter`), anonymous classes, `TimerTask`, and `javax.sound.sampled` audio playback
 - 🔹 Building small console apps end-to-end
 
 ---
