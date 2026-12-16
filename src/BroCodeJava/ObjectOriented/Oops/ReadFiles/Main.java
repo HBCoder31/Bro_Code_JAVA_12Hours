@@ -16,7 +16,7 @@ public class Main {
 
         // We will use BufferedReader + FileReader both together
 
-        String filePath = "C:\\Users\\Administrator\\OneDrive\\Desktop\\test.txt";
+        String filePath = "C:\\Users\\Administrator\\IdeaProjects\\Placement_Prep\\test.txt";
 
       //  BufferedReader reader = new BufferedReader(new FileReader(filePath));
 
