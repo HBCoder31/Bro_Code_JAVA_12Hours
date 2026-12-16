@@ -50,7 +50,7 @@ public class Main {
         String word = words.get(random.nextInt(words.size())); // index is going to be randomly generated, using nextInt to generate a random integer
                                                    //The range of random numbers would be dependent on the size of ArrayList words ( call the size method )
 
-        System.out.println(word);
+       // System.out.println(word);
 
 
        // String word = "google";
