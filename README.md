@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED8B00,100:5382A1&height=170&section=header&text=%E2%98%95%20Java%20Full%20Course&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Hand-Typed%20from%20Start%20to%20Finish&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Java Full Course Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1E1E,50:ED8B00,100:5382A1&height=200&section=header&text=Java%20Full%20Course&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Hand-Typed%20%E2%80%A2%2071%2F71%20Lessons%20%E2%80%A2%20100%25%20Complete&descAlignY=60&descSize=18" width="100%" alt="Java Full Course Header"/>
 
-<!-- Animated Typing SVG -->
+<!-- Animated Typing SVG Banner -->
 <a href="https://youtu.be/xTtL8E4LzTQ">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=ED8B00&center=true&vCenter=true&width=720&lines=71%2F71+Lessons+Completed+%F0%9F%8E%89;Every+line+of+Bro+Code's+12-hour+Java+course;Typed%2C+broken%2C+fixed+%26+understood+by+me!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=ED8B00&center=true&vCenter=true&width=720&lines=Every+line+typed%2C+broken%2C+fixed+%26+understood+by+me.;12+Hours+%E2%80%A2+71%2F71+Lessons+%E2%80%A2+121+Java+Files+%E2%80%A2+16+Mini-Projects;Java+25%2B+%7C+OOP+%7C+File+I%2FO+%7C+Generics+%7C+Multithreading" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,7 +22,10 @@
 
 </div>
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ED8B00,50:5382A1,100:ED8B00&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 ## 📖 About
 
@@ -32,7 +35,7 @@ This repo is my practice log for the **12-hour Java course by [Bro Code](https:/
 
 The repo follows the video's structure, from "Hello World" all the way through OOP, File I/O, Dates/Timers, Generics, HashMaps, Enums, Threading, Multithreading, and 16 console mini-projects (marked ⭐ in the video).
 
-<table>
+<table align="center">
 <tr>
 <td align="center"><b>71</b><br/>lessons in the course</td>
 <td align="center"><b>71</b><br/>completed (100%)</td>
@@ -41,21 +44,25 @@ The repo follows the video's structure, from "Hello World" all the way through O
 </tr>
 </table>
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:5382A1,50:ED8B00,100:5382A1&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 <a id="progress-tracker"></a>
 
 ## 📈 Progress Tracker
 
 <div align="center">
-  <img src="https://geps.dev/progress/100?dangerColor=ED8B00&warningColor=ED8B00&successColor=2ea44f" alt="100% Completed Progress Bar" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2200&pause=1200&color=2EA44F&center=true&vCenter=true&width=640&lines=%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D+100%25+COMPLETE!;71%2F71+Lessons+%E2%80%A2+16+Mini-Projects+%E2%80%A2+Course+Finished!" alt="100% Progress Bar" />
 </div>
-
-<br/>
 
 ✅ **Completed (71/71):** Basics → Control flow → Methods → Arrays → Full OOP series → ArrayLists → Exception Handling → File I/O → Dates & Times → Anonymous Classes → TimerTasks → Generics → HashMaps → Enums → Threading → Multithreading → 16 mini-projects & games!
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ED8B00,50:5382A1,100:ED8B00&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 ## 🗂️ Project Structure
 
@@ -78,13 +85,16 @@ Bro_Code_JAVA_12Hours/
 - **`TimeRelated/`** — date/time APIs, anonymous inner classes, and scheduled `TimerTask` demos.
 - **`AdvancedJava/`** — generics, HashMaps, enums, threading, and multithreading (each in its own package).
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:5382A1,50:ED8B00,100:5382A1&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 <a id="original-timeline"></a>
 
 ## 🕒 Original Course Timeline (Chronological #1–#71)
 
-Follow the course in **exact video order** — click any timestamp to jump to that moment in Bro Code's video, or open the matching file/package in this repo.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=1200&color=5382A1&vCenter=true&width=640&lines=Follow+along+in+exact+Bro+Code+video+order+(00%3A00%3A00+%E2%86%92+12%3A00%3A00);Click+any+timestamp+to+jump+straight+to+that+lesson!" alt="Timeline Hint" />
 
 | # | Time | Topic | Code |
 |---|------|-------|------|
@@ -160,7 +170,10 @@ Follow the course in **exact video order** — click any timestamp to jump to th
 | 70 | [11:23:04](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=40984s) | multithreading 🧶 | ✅ [`MultiThreadding/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/AdvancedJava/MultiThreadding) |
 | 71 | [11:31:02](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=41462s) | ⭐ alarm clock ⏰ | ✅ [`AlarmClock/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/AlarmClock) |
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ED8B00,50:5382A1,100:ED8B00&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 <a id="lesson-map"></a>
 
@@ -277,7 +290,10 @@ Located under [`src/BroCodeJava/AdvancedJava/`](https://github.com/HBCoder31/Bro
 | 69 | [11:12:45](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=40365s) | Threading 🧵 | ✅ [`Threading/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/AdvancedJava/Threading) |
 | 70 | [11:23:04](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=40984s) | Multithreading 🧶 | ✅ [`MultiThreadding/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/AdvancedJava/MultiThreadding) |
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:5382A1,50:ED8B00,100:5382A1&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 <a id="how-to-run"></a>
 
@@ -331,7 +347,7 @@ cd Bro_Code_JAVA_12Hours
 <details>
 <summary><b>🔵 VS Code</b></summary>
 
-1. Install the **[Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)**.
+1. Install the [**Extension Pack for Java**](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack).
 2. **File → Open Folder…** → select `Bro_Code_JAVA_12Hours`.
 3. Make sure VS Code uses JDK 25+: open the Command Palette (`Ctrl/Cmd + Shift + P`) → **Java: Configure Java Runtime**.
 4. Open any file in `src/` and click **Run** above `main` (or press `F5`).
@@ -373,11 +389,14 @@ javac -d out (Get-ChildItem -Recurse -Filter *.java src).FullName
 | Console input doesn't work in VS Code | Run in the **Integrated Terminal**, not the Debug Console. |
 | `javac` is not recognized | Add the JDK's `bin/` folder to your `PATH`, then reopen the terminal. |
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ED8B00,50:5382A1,100:ED8B00&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 ## 🎮 Try These First
 
-If you want a quick tour, run these and play:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2600&pause=1000&color=ED8B00&vCenter=true&width=520&lines=Want+a+quick+tour%3F+Run+these+mini-projects+first!" alt="Quick Tour Hint" />
 
 | Program | Why it's fun |
 |---------|--------------|
@@ -388,7 +407,10 @@ If you want a quick tour, run these and play:
 | [`BankingProgram.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/BankingProgram.java) | Menu-driven deposit / withdraw / balance app |
 | [`CountDownTimer/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/CountDownTimer) | Live countdown built with `Timer` & `TimerTask` |
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:5382A1,50:ED8B00,100:5382A1&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 ## 🧠 What I Learned
 
@@ -402,16 +424,22 @@ If you want a quick tour, run these and play:
 - 🔹 Concurrency fundamentals with `Runnable`, `Thread`, and multithreading
 - 🔹 Building 16 console apps and mini-games end-to-end
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ED8B00,50:5382A1,100:ED8B00&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 ## 🙏 Credits
 
-All lessons, structure and exercise ideas belong to **[Bro Code](https://www.youtube.com/@BroCodez)**.
-👉 **[Java Full Course for free ☕ (12 hours)](https://youtu.be/xTtL8E4LzTQ)** — go watch it and give him a ❤️.
+All lessons, structure and exercise ideas belong to [**Bro Code**](https://www.youtube.com/@BroCodez).
+👉 [**Java Full Course for free ☕ (12 hours)**](https://youtu.be/xTtL8E4LzTQ) — go watch it and give him a ❤️.
 
 This repo is my personal, hand-typed practice of that course and is **not affiliated with Bro Code**.
 
----
+<!-- Animated Border Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:5382A1,50:ED8B00,100:5382A1&height=4&animation=fadeIn" width="100%" alt="border"/>
+</p>
 
 <a id="author"></a>
 
@@ -424,11 +452,11 @@ This repo is my personal, hand-typed practice of that course and is **not affili
 [![GitHub](https://img.shields.io/badge/GitHub-HBCoder31-181717?style=for-the-badge&logo=github)](https://github.com/HBCoder31)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-HB31052006-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/HB31052006)
 
-⭐ **If this helped you learn Java, drop a star — it keeps me motivated!** ⭐
-
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2800&pause=1200&color=ED8B00&center=true&vCenter=true&width=580&lines=Thanks+for+visiting!+%E2%98%95;If+this+helped+you+learn+Java%2C+drop+a+%E2%AD%90!" alt="Footer Typing SVG" />
+
 <!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5382A1,100:ED8B00&height=100&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5382A1,50:ED8B00,100:1E1E1E&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer Wave"/>
 
 </div>
