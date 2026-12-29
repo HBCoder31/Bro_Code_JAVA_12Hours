@@ -1,8 +1,14 @@
 <div align="center">
 
-# ☕ Java Full Course — Hand-Typed
+<!-- Animated Wave Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED8B00,100:5382A1&height=170&section=header&text=%E2%98%95%20Java%20Full%20Course&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Hand-Typed%20from%20Start%20to%20Finish&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Java Full Course Banner" />
 
-### Every line of Bro Code's *"Java Full Course for free ☕"* — typed, broken, fixed & understood by me.
+<!-- Animated Typing SVG -->
+<a href="https://youtu.be/xTtL8E4LzTQ">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=ED8B00&center=true&vCenter=true&width=720&lines=71%2F71+Lessons+Completed+%F0%9F%8E%89;Every+line+of+Bro+Code's+12-hour+Java+course;Typed%2C+broken%2C+fixed+%26+understood+by+me!" alt="Typing SVG" />
+</a>
+
+<br/>
 
 [![Java](https://img.shields.io/badge/Java-25%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://jdk.java.net/)
 [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/)
@@ -10,7 +16,9 @@
 [![Progress](https://img.shields.io/badge/Progress-71%2F71_lessons-2ea44f?style=for-the-badge)](#progress-tracker)
 [![Status](https://img.shields.io/badge/Status-Completed-2ea44f?style=for-the-badge)](#progress-tracker)
 
-[▶ Watch the course](https://youtu.be/xTtL8E4LzTQ) · [🚀 Run it locally](#how-to-run) · [🗺️ Lesson map](#lesson-map) · [👤 Author](#author)
+<br/>
+
+[▶ Watch the course](https://youtu.be/xTtL8E4LzTQ) · [🕒 Original Timeline](#original-timeline) · [🗺️ Lesson Map](#lesson-map) · [🚀 Run it locally](#how-to-run) · [👤 Author](#author)
 
 </div>
 
@@ -39,6 +47,12 @@ The repo follows the video's structure, from "Hello World" all the way through O
 
 ## 📈 Progress Tracker
 
+<div align="center">
+  <img src="https://geps.dev/progress/100?dangerColor=ED8B00&warningColor=ED8B00&successColor=2ea44f" alt="100% Completed Progress Bar" />
+</div>
+
+<br/>
+
 ✅ **Completed (71/71):** Basics → Control flow → Methods → Arrays → Full OOP series → ArrayLists → Exception Handling → File I/O → Dates & Times → Anonymous Classes → TimerTasks → Generics → HashMaps → Enums → Threading → Multithreading → 16 mini-projects & games!
 
 ---
@@ -66,17 +80,99 @@ Bro_Code_JAVA_12Hours/
 
 ---
 
+<a id="original-timeline"></a>
+
+## 🕒 Original Course Timeline (Chronological #1–#71)
+
+Follow the course in **exact video order** — click any timestamp to jump to that moment in Bro Code's video, or open the matching file/package in this repo.
+
+| # | Time | Topic | Code |
+|---|------|-------|------|
+| 1 | [00:00:00](https://www.youtube.com/watch?v=xTtL8E4LzTQ) | introduction to java ☕ *(what Java is, JDK setup & creating a new project in IntelliJ IDEA)* | ✅ Setup / [`Main.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/Main.java) |
+| 2 | [00:10:58](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=658s) | variables ❎ | ✅ [`variable.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/variable.java) |
+| 3 | [00:31:30](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=1890s) | user input ⌨️ | ✅ [`UserInput.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/UserInput.java) |
+| 4 | [00:47:25](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=2845s) | ⭐ mad libs game 📕 | ✅ [`MadLibsGame.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/MadLibsGame.java) |
+| 5 | [00:54:08](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=3248s) | arithmetic 🧮 | ✅ [`ArithmeticOperators.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/ArithmeticOperators.java) |
+| 6 | [01:02:29](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=3749s) | ⭐ shopping cart program 🛒 | ✅ [`Exercise2.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/Exercise2.java) |
+| 7 | [01:09:00](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=4140s) | if statements 🤔 | ✅ [`ifStatements.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/ifStatements.java) |
+| 8 | [01:22:28](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=4948s) | random numbers 🔀 | ✅ [`RandomClass.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/RandomClass.java) |
+| 9 | [01:27:28](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=5248s) | math class 📐 | ✅ [`MathCLass.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/MathCLass.java) |
+| 10 | [01:42:37](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=6157s) | printf 🖨️ | ✅ [`printf.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/printf.java) |
+| 11 | [01:56:14](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=6974s) | ⭐ compound interest calculator 💸 | ✅ [`CompoundInterestCalculator.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/CompoundInterestCalculator.java) |
+| 12 | [02:03:47](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=7427s) | nested if statements 🎟️ | ✅ [`nestedif.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/nestedif.java) |
+| 13 | [02:10:20](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=7820s) | string methods 🧵 | ✅ [`StringMethods.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/StringMethods.java) |
+| 14 | [02:18:55](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=8335s) | substrings 📧 | ✅ [`substring.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/substring.java) |
+| 15 | [02:27:00](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=8820s) | ⭐ weight converter 🏋️ | ✅ [`WeightConverter.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/WeightConverter.java) |
+| 16 | [02:35:19](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=9319s) | ternary operator ❔ | ✅ [`ternaryOperator.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/ternaryOperator.java) |
+| 17 | [02:41:10](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=9670s) | ⭐ temperature converter 🌡️ | ✅ [`TemperatureConverter.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/TemperatureConverter.java) |
+| 18 | [02:49:05](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=10145s) | enhanced switches 💡 | ✅ [`EnhancedSwitches.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/EnhancedSwitches.java) |
+| 19 | [02:57:42](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=10662s) | ⭐ calculator program 🖩 | ✅ [`Calculator.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/Calculator.java) |
+| 20 | [03:09:58](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=11398s) | logical operators ❕ | ✅ [`logicalOperators.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/logicalOperators.java) |
+| 21 | [03:21:23](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=12083s) | while loops ♾️ | ✅ [`whileLoops.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/whileLoops.java) |
+| 22 | [03:33:47](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=12827s) | ⭐ number guessing game 🔢 | ✅ [`NumberGuessingGame.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/NumberGuessingGame.java) |
+| 23 | [03:43:33](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=13413s) | for loops 🔂 | ✅ [`forLoop.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/forLoop.java) |
+| 24 | [03:53:33](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=14013s) | break & continue 🚦 | ✅ [`breakContinue.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/breakContinue.java) |
+| 25 | [03:55:45](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=14145s) | nested loops ➿ | ✅ [`nestedLoop.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/nestedLoop.java) |
+| 26 | [04:04:27](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=14667s) | methods 📞 | ✅ [`Methods.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/Methods.java) |
+| 27 | [04:19:51](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=15591s) | overloaded methods 🍕 | ✅ [`OverLoadedMethods.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/OverLoadedMethods.java) |
+| 28 | [04:25:59](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=15959s) | variable scope 🏠 | ✅ [`VariableScope.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/VariableScope.java) |
+| 29 | [04:30:57](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=16257s) | ⭐ banking program 💰 | ✅ [`BankingProgram.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/BankingProgram.java) |
+| 30 | [04:51:26](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=17486s) | ⭐ dice roller program 🎲 | ✅ [`DiceRollerProgram.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/DiceRollerProgram.java) |
+| 31 | [05:03:26](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=18206s) | arrays 🍎 | ✅ [`array.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/array.java) |
+| 32 | [05:12:35](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=18755s) | enter user input into an array ➡️ | ✅ [`UserInputArray.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/UserInputArray.java) |
+| 33 | [05:20:38](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=19238s) | search an array 🔎 | ✅ [`searchInArray.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/searchInArray.java) |
+| 34 | [05:28:07](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=19687s) | varargs 💬 | ✅ [`varargs.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/varargs.java) |
+| 35 | [05:34:36](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=20076s) | 2d arrays ⬜ | ✅ [`arrays_2d.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/arrays_2d.java) |
+| 36 | [05:44:13](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=20653s) | ⭐ quiz game 💯 | ✅ [`JavaQuizGame.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/JavaQuizGame.java) |
+| 37 | [05:59:14](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=21554s) | ⭐ rock paper scissors 🗿 | ✅ [`RockPaperScissors.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/RockPaperScissors.java) |
+| 38 | [06:15:02](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=22502s) | ⭐ slot machine 🎰 | ✅ [`SlotMachine.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Projects/SlotMachine.java) |
+| 39 | [06:41:47](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=24107s) | object-oriented programming 🧱 | ✅ [`Oops1.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/ObjectOriented/Oops/Oops1.java) |
+| 40 | [06:51:38](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=24698s) | constructors 🔨 | ✅ [`Constructor/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Constructor) |
+| 41 | [07:01:45](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=25305s) | overloaded constructors 🛠️ | ✅ [`OverloadConstructors/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/OverloadConstructors) |
+| 42 | [07:08:22](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=25702s) | array of objects 🗃️ | ✅ [`Array_Of_Objects/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Array_Of_Objects) |
+| 43 | [07:14:07](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=26047s) | static 🤝 | ✅ [`Static/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Static) |
+| 44 | [07:22:04](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=26524s) | inheritance 👨‍👧‍👦 | ✅ [`Inheritance/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Inheritance) |
+| 45 | [07:31:09](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=27069s) | super 🔝 | ✅ [`Super/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Super) |
+| 46 | [07:41:37](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=27697s) | method overriding ♻️ | ✅ [`Method_Overriding/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Method_Overriding) |
+| 47 | [07:46:08](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=27968s) | tostring method 🎉 | ✅ [`ToString/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/ToString) |
+| 48 | [07:51:58](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=28318s) | abstraction 🌫️ | ✅ [`Abstraction/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Abstraction) |
+| 49 | [08:01:30](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=28890s) | interfaces 📋 | ✅ [`Interface/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Interface) |
+| 50 | [08:07:44](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=29264s) | polymorphism 🎭 | ✅ [`Polymorphism/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Polymorphism) |
+| 51 | [08:14:27](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=29667s) | runtime polymorphism 🤷‍♂️ | ✅ [`RuntimePolymorphism/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/RuntimePolymorphism) |
+| 52 | [08:19:35](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=29975s) | getters and setters 🔐 | ✅ [`GettersAndSetters/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/GettersAndSetters) |
+| 53 | [08:29:39](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=30579s) | aggregation 🏫 | ✅ [`Aggregation/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Aggregation) |
+| 54 | [08:39:02](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=31142s) | composition ⚙️ | ✅ [`Composition/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Composition) |
+| 55 | [08:45:17](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=31517s) | wrapper classes 🎁 | ✅ [`WrapperClasses/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/WrapperClasses) |
+| 56 | [08:55:51](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=32151s) | arraylists 📃 | ✅ [`ArrayLists/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/ArrayLists) |
+| 57 | [09:05:29](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=32729s) | exception handling ⚠️ | ✅ [`Exceptions/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/Exceptions) |
+| 58 | [09:13:28](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=33208s) | write files ✍ | ✅ [`WriteFiles/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/WriteFiles) |
+| 59 | [09:21:58](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=33718s) | read files 📖 | ✅ [`ReadFiles/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/ObjectOriented/Oops/ReadFiles) |
+| 60 | [09:28:50](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=34130s) | ⭐ music player 🎼 | ✅ [`AudioPlayer/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/AudioPlayer) |
+| 61 | [09:43:10](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=34990s) | ⭐ hangman game 🕺 | ✅ [`HangmanGame/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/HangmanGame) |
+| 62 | [10:11:42](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=36702s) | dates & times 📆 | ✅ [`DatesAndTime.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/TimeRelated/DatesAndTime.java) |
+| 63 | [10:20:24](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37224s) | anonymous classes 🕵️‍♂️ | ✅ [`AnonymousClasses/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/TimeRelated/AnonymousClasses) |
+| 64 | [10:25:23](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37523s) | timertasks ⏲️ | ✅ [`TimerTask/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/TimeRelated/TimerTask) |
+| 65 | [10:31:45](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=37905s) | ⭐ countdown timer ⏳ | ✅ [`CountDownTimer/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/CountDownTimer) |
+| 66 | [10:38:16](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=38296s) | generics 📦 | ✅ [`Generics/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/AdvancedJava/Generics) |
+| 67 | [10:52:09](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=39129s) | hashmaps 🗺️ | ✅ [`HashMaps/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/AdvancedJava/HashMaps) |
+| 68 | [11:02:38](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=39758s) | enums 📅 | ✅ [`Enums/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/AdvancedJava/Enums) |
+| 69 | [11:12:45](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=40365s) | threading 🧵 | ✅ [`Threading/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/AdvancedJava/Threading) |
+| 70 | [11:23:04](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=40984s) | multithreading 🧶 | ✅ [`MultiThreadding/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/AdvancedJava/MultiThreadding) |
+| 71 | [11:31:02](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=41462s) | ⭐ alarm clock ⏰ | ✅ [`AlarmClock/`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/tree/main/src/BroCodeJava/Projects/AlarmClock) |
+
+---
+
 <a id="lesson-map"></a>
 
-## 🗺️ Lesson Map
+## 🗺️ Lesson Map (By Topic)
 
-Click a lesson to jump to that exact moment in the video. Every lesson is ✅ typed & pushed!
+Prefer browsing by concept instead of video timestamp? Here are all 71 lessons grouped by topic. Every single one is ✅ typed & pushed!
 
 ### 🧪 Fundamentals
 
 | # | Time | Topic | Code |
 |---|------|-------|------|
-| 1 | [00:00:00](https://www.youtube.com/watch?v=xTtL8E4LzTQ) | Introduction to Java ☕ | ✅ [`Main.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/Main.java) |
+| 1 | [00:00:00](https://www.youtube.com/watch?v=xTtL8E4LzTQ) | Introduction to Java ☕ *(what Java is, JDK setup & creating a new project in IntelliJ IDEA)* | ✅ Setup / [`Main.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/Main.java) |
 | 2 | [00:10:58](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=658s) | Variables ❎ | ✅ [`variable.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/variable.java) |
 | 3 | [00:31:30](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=1890s) | User input ⌨️ | ✅ [`UserInput.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/UserInput.java) |
 | 5 | [00:54:08](https://www.youtube.com/watch?v=xTtL8E4LzTQ&t=3248s) | Arithmetic 🧮 | ✅ [`ArithmeticOperators.java`](https://github.com/HBCoder31/Bro_Code_JAVA_12Hours/blob/main/src/BroCodeJava/Codes/ArithmeticOperators.java) |
@@ -329,5 +425,10 @@ This repo is my personal, hand-typed practice of that course and is **not affili
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-HB31052006-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/HB31052006)
 
 ⭐ **If this helped you learn Java, drop a star — it keeps me motivated!** ⭐
+
+<br/>
+
+<!-- Animated Wave Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5382A1,100:ED8B00&height=100&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
